@@ -1,7 +1,7 @@
 Welcome to the VIRT2 wiki!
 
-##Documentation
+# Documentation
 Contains the installation and setup of proxmox
 
-#Wrapper Script
+# Wrapper Script
 Details about the script to manage the containers
